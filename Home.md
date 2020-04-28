@@ -8,6 +8,6 @@ Welcome to the 7dtd_nejinejicreate wiki!
 水  
 中毒  
 
-- food
+- food  
 最大スタミナ  
 中毒  
