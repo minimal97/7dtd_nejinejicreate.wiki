@@ -11,3 +11,6 @@ Welcome to the 7dtd_nejinejicreate wiki!
 - food  
 最大スタミナ  
 中毒  
+
+## ui_display.xml
+アイテムの表示とか
