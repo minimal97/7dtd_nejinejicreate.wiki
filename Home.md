@@ -21,4 +21,8 @@ ui_display.xmlに定義された名前を指定する。
 ## ModInfo.xml
 MODの説明書
 
-
+## Localization.txt
+MODで追加するアイテム名などの表記
+カンマ区切りのCSVファイル
+先頭行は、keyのあとに、言語名になる。
+keyにDescをつけると、アイテム説明欄。
