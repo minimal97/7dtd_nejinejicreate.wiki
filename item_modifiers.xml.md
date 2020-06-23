@@ -1,7 +1,7 @@
 ## item_modifiers.xmlに関するメモ
 
-configsタグ
-appendタグ
+### configsタグ
+### appendタグ
 xpath="/item_modifiers"
 
 item_modifierタグ
