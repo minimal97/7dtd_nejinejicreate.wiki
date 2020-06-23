@@ -10,22 +10,24 @@
 
 ### item_modifierタグ
 アイテム種類がアクセサリであることを定義。
-#### nameタグ
+
+#### nameプロパティ
 アイテムの管理名
 "modMeleeWoodSplitter2" 
 
-#### installable_tagsタグ
+#### installable_tagsプロパティ
 ="melee"
-#### modifier_tags
+#### modifier_tagsプロパティ
 ="damageWood" 
 
-#### type="attachment">
+#### typeプロパティ
+="attachment">
 
-### property 
-#### name
+### propertyタグ
+#### name プロパティ
 ="UnlockedBy"
 
-#### value
+#### valueプロパティ
 ="modMeleeWoodSplitterSchematic"
     		<property name="Stacknumber" value="1"/> <property name="Group" value="Mods"/>
     		<property name="DropMeshfile" value="#Other/Items?Misc/sack_droppedPrefab.prefab"/>
