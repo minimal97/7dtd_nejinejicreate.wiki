@@ -5,7 +5,8 @@
 ここから、configsであることを示す。
 
 ### appendタグ
-xpath="/item_modifiers"
+追加するクラスの定義。
+ここでは、 xpath="/item_modifiers"
 
 item_modifierタグ
 
