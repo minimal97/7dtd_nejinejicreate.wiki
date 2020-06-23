@@ -15,8 +15,18 @@
 "modMeleeWoodSplitter2" 
 
 #### installable_tagsタグ
-="melee" modifier_tags="damageWood" type="attachment">
-    		<property name="UnlockedBy" value="modMeleeWoodSplitterSchematic"/>
+="melee"
+#### modifier_tags
+="damageWood" 
+
+#### type="attachment">
+
+### property 
+#### name
+="UnlockedBy"
+
+#### value
+="modMeleeWoodSplitterSchematic"
     		<property name="Stacknumber" value="1"/> <property name="Group" value="Mods"/>
     		<property name="DropMeshfile" value="#Other/Items?Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="flamethrowerTrap"/>
