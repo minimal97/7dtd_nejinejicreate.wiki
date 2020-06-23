@@ -8,9 +8,14 @@
 追加するクラスの定義。
 ここでは、 xpath="/item_modifiers"
 
-item_modifierタグ
+### item_modifierタグ
+アイテム種類がアクセサリであることを定義。
+#### nameタグ
+アイテムの管理名
+"modMeleeWoodSplitter2" 
 
-name="modMeleeWoodSplitter2" installable_tags="melee" modifier_tags="damageWood" type="attachment">
+#### installable_tagsタグ
+="melee" modifier_tags="damageWood" type="attachment">
     		<property name="UnlockedBy" value="modMeleeWoodSplitterSchematic"/>
     		<property name="Stacknumber" value="1"/> <property name="Group" value="Mods"/>
     		<property name="DropMeshfile" value="#Other/Items?Misc/sack_droppedPrefab.prefab"/>
