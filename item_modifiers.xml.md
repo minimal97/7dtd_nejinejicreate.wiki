@@ -1,6 +1,9 @@
 ## item_modifiers.xmlに関するメモ
+メモなので、間違いがあると思います。
 
 ### configsタグ
+ここから、configsであることを示す。
+
 ### appendタグ
 xpath="/item_modifiers"
 
