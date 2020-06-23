@@ -1,1 +1,2 @@
-item_modifiers.xmlに関するメモ
+## item_modifiers.xmlに関するメモ
+
