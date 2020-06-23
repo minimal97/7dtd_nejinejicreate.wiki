@@ -17,6 +17,8 @@ ui_display.xmlに定義された名前を指定する。
 アイテム情報で何を表示するか。  
 最大スタミナ、水など。
 
+## item_modifiers.xml
+アクセサリアイテムを定義する。
 
 ## ModInfo.xml
 MODの説明書
