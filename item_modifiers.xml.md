@@ -33,12 +33,14 @@ attachment
 ### propertyタグ
 #### name 
 設定値名
-UnlockedBy 
-Stacknumber 
-Group 
-DropMeshfile
-CustomIcon
-
+| 値  | 意味 |
+| --- | ---- |
+|  UnlockedBy | クリエイト条件  |
+|  Stacknumber | 1スタック量  |
+|  Group |   |
+|  DropMeshfile | 落とした時のモデル  |
+|  CustomIcon  | アイコン  |
+ 
 #### value
 設定値
 modMeleeWoodSplitterSchematic
