@@ -24,10 +24,16 @@
 ="attachment">
 
 ### propertyタグ
-#### name プロパティ
+#### name 
 ="UnlockedBy"
+="Group"
+"DropMeshfile"
+"CustomIcon" 
+"DamageModifier" 
 
-#### valueプロパティ
+
+
+####
 ="modMeleeWoodSplitterSchematic"
     		<property name="Stacknumber" value="1"/> <property name="Group" value="Mods"/>
     		<property name="DropMeshfile" value="#Other/Items?Misc/sack_droppedPrefab.prefab"/>
