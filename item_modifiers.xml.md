@@ -16,6 +16,7 @@
 "modMeleeWoodSplitter2" 
 
 #### installable_tagsプロパティ
+どのアイテムに装着できるか。  
 ="melee" 
 
 #### modifier_tagsプロパティ
