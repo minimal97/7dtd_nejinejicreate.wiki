@@ -16,31 +16,38 @@
 "modMeleeWoodSplitter2" 
 
 #### installable_tagsプロパティ
-="melee"
+="melee" 
+
 #### modifier_tagsプロパティ
 ="damageWood" 
 
 #### typeプロパティ
-="attachment">
+="attachment"
 
 ### propertyタグ
 #### name 
+設定値名
+UnlockedBy 
+Stacknumber 
+Group 
+DropMeshfile
+CustomIcon
 
+#### value
+設定値
+modMeleeWoodSplitterSchematic
+
+### effect_group
+
+#### tiered
 
 ### passive_effectタグ
 #### name
 
+DamageModifier
 
-    	<item_modifier name="modMeleeWoodSplitter2" installable_tags="melee" modifier_tags="damageWood" type="attachment">
-    		<property name="UnlockedBy" value="modMeleeWoodSplitterSchematic"/>
-    		<property name="Stacknumber" value="1"/> <property name="Group" value="Mods"/>
-    		<property name="DropMeshfile" value="#Other/Items?Misc/sack_droppedPrefab.prefab"/>
-            <property name="CustomIcon" value="flamethrowerTrap"/>
-    		<effect_group tiered="false">
-    			<passive_effect name="DamageModifier" operation="perc_add" value=".35" tags="wood"/>
-    			<triggered_effect trigger="onSelfEquipStart" action="AddBuff" buff="buffHarvestXPBalance"/>
-    			<triggered_effect trigger="onSelfEquipStop" action="RemoveBuff" buff="buffHarvestXPBalance"/>
-    		</effect_group>
-    		<property name="PickupJournalEntry" value="augmentGunsTip"/>
-    	</item_modifier>
+#### operation
+perc_add
+
+#### tags
 
