@@ -13,17 +13,17 @@
 
 #### nameプロパティ
 アイテムの管理名
-"modMeleeWoodSplitter2" 
+modMeleeWoodSplitter2
 
 #### installable_tagsプロパティ
 どのアイテムに装着できるか。  
-="melee" 
+melee
 
 #### modifier_tagsプロパティ
-="damageWood" 
+damageWood
 
 #### typeプロパティ
-="attachment"
+attachment
 
 ### propertyタグ
 #### name 
