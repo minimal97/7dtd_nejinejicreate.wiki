@@ -19,7 +19,10 @@ modMeleeWoodSplitter2
 
 #### installable_tagsプロパティ
 どのアイテムに装着できるか。  
-melee
+
+| 値  | 意味 |
+| --- | ---- |
+| melee  | 近接武器  |
 
 #### modifier_tagsプロパティ
 damageWood
