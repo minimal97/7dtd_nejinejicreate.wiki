@@ -25,15 +25,12 @@
 
 ### propertyタグ
 #### name 
-="UnlockedBy"
-="Group"
-"DropMeshfile"
-"CustomIcon" 
-"DamageModifier" 
 
 
+### passive_effectタグ
+#### name
 
-####
+
 ="modMeleeWoodSplitterSchematic"
     		<property name="Stacknumber" value="1"/> <property name="Group" value="Mods"/>
     		<property name="DropMeshfile" value="#Other/Items?Misc/sack_droppedPrefab.prefab"/>
