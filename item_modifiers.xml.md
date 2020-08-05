@@ -31,7 +31,8 @@
 #### name
 
 
-="modMeleeWoodSplitterSchematic"
+    	<item_modifier name="modMeleeWoodSplitter2" installable_tags="melee" modifier_tags="damageWood" type="attachment">
+    		<property name="UnlockedBy" value="modMeleeWoodSplitterSchematic"/>
     		<property name="Stacknumber" value="1"/> <property name="Group" value="Mods"/>
     		<property name="DropMeshfile" value="#Other/Items?Misc/sack_droppedPrefab.prefab"/>
             <property name="CustomIcon" value="flamethrowerTrap"/>
@@ -43,6 +44,3 @@
     		<property name="PickupJournalEntry" value="augmentGunsTip"/>
     	</item_modifier>
 
-    </append>
-</configs>
-© 2020 
