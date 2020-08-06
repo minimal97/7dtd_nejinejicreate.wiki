@@ -59,15 +59,6 @@ modMeleeWoodSplitterSchematic
 | --- | ---- |
 | DamageModifier |  |
 | BlockDamage |  |
-| DamageModifier |  |
-| MaxRange | ---- |
-| MaxRange | ---- |
-| MaxRange | ---- |
-| MaxRange | ---- |
-| MaxRange | ---- |
-| MaxRange | ---- |
-| MaxRange | ---- |
-| MaxRange | ---- |
 
 #### operation
 perc_add
