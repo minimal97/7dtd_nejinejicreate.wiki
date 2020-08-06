@@ -55,8 +55,19 @@ modMeleeWoodSplitterSchematic
 
 ### passive_effectタグ
 #### name
-
-DamageModifier
+| 値  | 意味 |
+| --- | ---- |
+| DamageModifier |  |
+| BlockDamage |  |
+| DamageModifier |  |
+| MaxRange | ---- |
+| MaxRange | ---- |
+| MaxRange | ---- |
+| MaxRange | ---- |
+| MaxRange | ---- |
+| MaxRange | ---- |
+| MaxRange | ---- |
+| MaxRange | ---- |
 
 #### operation
 perc_add
