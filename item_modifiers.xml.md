@@ -40,6 +40,10 @@ attachment
 |  Group |   |
 |  DropMeshfile | 落とした時のモデル  |
 |  CustomIcon  | アイコン  |
+|  BarrelScale |   |
+|  ScopeCameraOffset |   |
+|  SellableToTrader |   |
+|  DescriptionKey |   |
  
 #### value
 設定値
