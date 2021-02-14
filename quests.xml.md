@@ -29,3 +29,12 @@
 |shareable|共有可能かどうか|
 |repeatable|何度もできるかどうか|
 
+### objectiveタグ
+
+#### propertyタグ
+
+
+
+
+
+
